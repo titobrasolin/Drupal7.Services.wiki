@@ -1,10 +1,10 @@
-**1: Activate the Devel module in Drupal**
+**1: Activate the Devel module in Drupal**  
 Make sure you tick the "Display $page array" tickbox.
 
 **2: Visit a node that has the field you want to implement**
 
-**3: Find #items in the tree structure of the page array** 
-Inside under the "0" item you will find the values that you will map to your node class. In this case, "target_id" in an entity reference field is the interesting one.
+**3: Find #items in the tree structure of the page array**  
+Inside under the "0" item you will find the values that you will map to your node class. In this case, "target_id" in an entity reference field is the interesting one.  
 ![](https://i.imgur.com/Ur2ez0P.png)
 
 **4: Add the following to your BaseNode .cs file**
