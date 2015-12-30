@@ -1,4 +1,4 @@
-**1: Activate the Devel module in Drupal **
+**1: Activate the Devel module in Drupal**
 Make sure you tick the "Display $page array" tickbox.
 
 **2: Visit a node that has the field you want to implement**
