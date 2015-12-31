@@ -12,7 +12,7 @@ Inside under the "0" item you will find the values that you will map to your nod
 
     public class entity
     {
-        public string[] und { get; set; }
+        public string target_id { get; set; }
     }
 
 I recommend that you add all field types into the BaseNode class so you can reuse them in the node type .cs files.
