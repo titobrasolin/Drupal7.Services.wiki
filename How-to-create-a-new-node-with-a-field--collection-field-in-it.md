@@ -45,5 +45,5 @@ Now let's add one single item to the `field_invoice_item` field. Unfortunately, 
         { "field_invoice_item", field_invoice_item }
     };
     var new_result = d7.NodeCreate (new_invoice);
-```csharp
+```
 Tip: if your are inside an IDE (e.g. NetBeans) a breakpoint here http://cgit.drupalcode.org/services/tree/resources/node_resource.inc?h=7.x-3.x#n343 will help you understand what's going on.
